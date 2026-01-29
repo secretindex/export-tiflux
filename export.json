@@ -1,0 +1,1946 @@
+[
+  {
+    "status": true,
+    "data": {
+      "RecadAPI": {
+        "pessoa": {
+          "perfil": {
+            "nome": "ADRIANA SILVA QUEIROZ DE ALBUQUERQUE",
+            "nome_social": null,
+            "nascimento": "1973-02-17",
+            "obito": null,
+            "sexo": "F",
+            "estado_civil": "apxjjr",
+            "nome_pai": "ANTONIO VILANOVA QUEIROZ",
+            "nome_mae": "NECIMAR DA SILVA QUEIROZ",
+            "obs1": " ",
+            "obs2": null
+          },
+          "bio": {
+            "pne": null,
+            "etnia": null,
+            "naturalidade": "",
+            "nacionalidade": "Brasileira"
+          },
+          "documentos": {
+            "cpf": {
+              "cpf": "77922905491",
+              "cpf_dv": "00",
+              "protocolo": "1C6C.D203.1670.EE76",
+              "data_consulta": "2025-11-06 14:38:55"
+            },
+            "identidade": {
+              "identidade": "1267975",
+              "emissao": "2012-12-04 00:00:00",
+              "emissor": "SDS",
+              "uf": "RN"
+            },
+            "cnh": {},
+            "titulo_eleitor": {
+              "titulo_eleitor": "012984711600",
+              "secao": "0318",
+              "zona": "003",
+              "emissao": "2013-10-11",
+              "localidade": 7221
+            },
+            "ppn": {
+              "ppn": "18194929615",
+              "emissao": "1996-07-19"
+            }
+          },
+          "contatos": {
+            "telefones": [
+              {
+                "tel_id": "6841447330388100148",
+                "tipo": "M",
+                "dddi": 55,
+                "ddd": 84,
+                "prefixo": "99979",
+                "sufixo": "1170",
+                "verif_sms": 0,
+                "verif_manual": 0,
+                "tel_class": "C",
+                "tel_obs": ""
+              }
+            ],
+            "emails": [
+              {
+                "email_id": "6841447712820764606",
+                "email": "adrianasqueirooz@gmail.com",
+                "verif": 0,
+                "email_class": "P"
+              }
+            ],
+            "enderecos": [
+              {
+                "cep": "59082410",
+                "tipo_logradouro": "RUA",
+                "logradouro": "INDUSTRIAL JOÃO MOTTA",
+                "numero": "1541",
+                "complemento": "CD LIBERDADE",
+                "bairro": "Capim Macio",
+                "cidade": "Natal"
+              }
+            ]
+          },
+          "familia": {
+            "ytdld6": [
+              {
+                "id": "6842898207284179817",
+                "cpf": "70323799400",
+                "nome": "LUISA QUEIROZ DE ALBUQUERQUE",
+                "nome_social": null,
+                "nascimento": "2008-11-17",
+                "obito": null,
+                "sexo": "f6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7221,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133481386402423",
+                  "pf_id": "6842898207284179817",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2008-11-17",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2008-11-17",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "f4p7xc": [],
+            "w8tnca": [],
+            "tnarzl": [],
+            "orad47": [],
+            "all2rq": [],
+            "bqcsnt": [],
+            "yfu1yn": []
+          }
+        },
+        "avatar": {
+          "wa9tia": {
+            "public": [],
+            "private": [
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/21555e1c4836c796eba061ac95dfe3.jpg"
+              },
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/9adea8ebe3845bb65af3360a4f3008.jpg"
+              }
+            ]
+          }
+        },
+        "servidor": {
+          "matriculas": [],
+          "info_extras": {},
+          "ctps": [
+            {
+              "ctps": "10677",
+              "ctps_serie": "0011",
+              "ctps_digital": "false",
+              "ctps_emissao": "1992-03-25",
+              "ctps_uf": "RN",
+              "contratos": []
+            }
+          ],
+          "ctc": []
+        },
+        "biometria": {
+          "facial": [],
+          "digital": []
+        },
+        "avaliacao": {
+          "selecionado": "5"
+        },
+        "validacao": {
+          "protocolo": "30ede186b475",
+          "emissao": "2025-11-06 14:39:03"
+        },
+        "docs": {
+          "s4ljz9": [],
+          "cnbbg1": [],
+          "me1zbp": [],
+          "kilwf3": [
+            {
+              "file_id": "c4d469270379e22fab4855032e4411.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/c4d469270379e22fab4855032e4411.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267134
+              }
+            }
+          ],
+          "cjiy3i": [],
+          "j8rzfu": [
+            {
+              "file_id": "b20a02442aa6a4d2b1330138aba555.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/b20a02442aa6a4d2b1330138aba555.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267521
+              }
+            }
+          ],
+          "b1f25k": [],
+          "dhar00": [
+            {
+              "file_id": "aebe58dcec2f0e6aee30e7dac24dff.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/aebe58dcec2f0e6aee30e7dac24dff.jpg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762266994
+              }
+            },
+            {
+              "file_id": "644c280e19e685bdbaf043f5fcc9d2.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/644c280e19e685bdbaf043f5fcc9d2.jpg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762266960
+              }
+            }
+          ],
+          "ydog05": [
+            {
+              "file_id": "4736fbb9420ea520b01268ee16c1d7.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/4736fbb9420ea520b01268ee16c1d7.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267587
+              }
+            },
+            {
+              "file_id": "31998b0012ade0b53f9df7186e7439.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/31998b0012ade0b53f9df7186e7439.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267561
+              }
+            }
+          ],
+          "uw7l3t": [],
+          "rfgp1s": [
+            {
+              "file_id": "689327e8a4a337421b9842aded7cac.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/689327e8a4a337421b9842aded7cac.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267215
+              }
+            }
+          ],
+          "eoaedt": [],
+          "mw7ejh": [],
+          "hg7h0v": [
+            {
+              "file_id": "7d8b67657274dab7962c030e0a0649.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/7d8b67657274dab7962c030e0a0649.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267067
+              }
+            }
+          ],
+          "yfq7bg": [],
+          "b2j5qi": [
+            {
+              "file_id": "701e9612eedfc226d4162e1d036c2b.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/701e9612eedfc226d4162e1d036c2b.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267171
+              }
+            }
+          ],
+          "eiq3g9": [],
+          "zmspog": [],
+          "sdh4ld": [
+            {
+              "file_id": "cd60ba791b62fd5fb8f5ea8e92051a.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/cd60ba791b62fd5fb8f5ea8e92051a.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267475
+              }
+            },
+            {
+              "file_id": "be9cd37bd83d669817920f9b44be34.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/be9cd37bd83d669817920f9b44be34.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267426
+              }
+            }
+          ],
+          "tdlt8z": [],
+          "kneeio": [],
+          "d1pnsj": [],
+          "btvl1j": [],
+          "un8jiv": [],
+          "ebdf70": [],
+          "d06f17": [],
+          "f92d1a": [],
+          "f7e2ae": [],
+          "wxgu4d": [
+            {
+              "file_id": "596b5d03f3e5bd759a4ba32c18e663.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/596b5d03f3e5bd759a4ba32c18e663.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1762267286
+              }
+            }
+          ]
+        },
+        "elapsed_time_ms": 1000
+      }
+    }
+  },
+  {
+    "status": true,
+    "data": {
+      "RecadAPI": {
+        "pessoa": {
+          "perfil": {
+            "nome": "ALAIDE TEREZA DANTAS DA SILVA PEDROSA",
+            "nome_social": null,
+            "nascimento": "1977-07-27",
+            "obito": null,
+            "sexo": "F",
+            "estado_civil": "t5f9wm",
+            "nome_pai": "OSVALDO TADEU DANTAS DOS SANTOS",
+            "nome_mae": "MARIA DO SOCORRO SILVA DOS SANTOS",
+            "obs1": " ",
+            "obs2": null
+          },
+          "bio": {
+            "pne": null,
+            "etnia": null,
+            "naturalidade": "",
+            "nacionalidade": "Brasileira"
+          },
+          "documentos": {
+            "cpf": {
+              "cpf": "87699834453",
+              "cpf_dv": "00",
+              "protocolo": "77BA.51AE.B916.04E1",
+              "data_consulta": "2025-11-14 19:37:24"
+            },
+            "identidade": {
+              "identidade": "1469546",
+              "emissao": "1999-08-24 00:00:00",
+              "emissor": "SDS",
+              "uf": "RN"
+            },
+            "cnh": {},
+            "titulo_eleitor": {
+              "titulo_eleitor": "017488221627",
+              "secao": "0173",
+              "zona": "004",
+              "emissao": "2013-09-19",
+              "localidade": 7221
+            },
+            "ppn": {
+              "ppn": "11995808851",
+              "emissao": "2025-11-12"
+            }
+          },
+          "contatos": {
+            "telefones": [
+              {
+                "tel_id": "6848642655750517566",
+                "tipo": "M",
+                "dddi": 55,
+                "ddd": 84,
+                "prefixo": "99118",
+                "sufixo": "6902",
+                "verif_sms": 0,
+                "verif_manual": 0,
+                "tel_class": "C",
+                "tel_obs": ""
+              }
+            ],
+            "emails": [],
+            "enderecos": [
+              {
+                "cep": "59140000",
+                "tipo_logradouro": "RUA",
+                "logradouro": "AURINO VILA",
+                "numero": "206",
+                "complemento": "CASA 09",
+                "bairro": null,
+                "cidade": null
+              }
+            ]
+          },
+          "familia": {
+            "ytdld6": [
+              {
+                "id": "6848846464408017575",
+                "cpf": "12527158463",
+                "nome": "JULIA DANTAS PINHEIRO PEDROSA",
+                "nome_social": null,
+                "nascimento": "2014-01-13",
+                "obito": null,
+                "sexo": "f6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7221,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133530158133517",
+                  "pf_id": "6848846464408017575",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2014-01-13",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2014-01-13",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              },
+              {
+                "id": "6848844472465159474",
+                "cpf": "09405074474",
+                "nome": "EMANUEL DANTAS PINHEIRO PEDROSA",
+                "nome_social": null,
+                "nascimento": "1999-06-16",
+                "obito": null,
+                "sexo": "m6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7221,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133530158133517",
+                  "pf_id": "6848844472465159474",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "1999-06-16",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "1999-06-16",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "f4p7xc": [],
+            "w8tnca": [
+              {
+                "id": "6848842721560825847",
+                "cpf": "02199024458",
+                "nome": "DIOGO PINHEIRO FERNANDES PEDROSA",
+                "nome_social": null,
+                "nascimento": "1976-10-01",
+                "obito": null,
+                "sexo": "m6rj36",
+                "est_civil": "t5f9wm",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": null,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133530158133517",
+                  "pf_id": "6848842721560825847",
+                  "rel": "w8tnca",
+                  "data_inicio_dep": "1999-06-02",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "1999-06-02",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "tnarzl": [],
+            "orad47": [],
+            "all2rq": [],
+            "bqcsnt": [],
+            "yfu1yn": []
+          }
+        },
+        "avatar": {
+          "wa9tia": {
+            "public": [],
+            "private": [
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/1736dbbc8c3402888539d677e79f80.jpg"
+              },
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/8e62bdc4edde053fcf4ca622d42e81.jpg"
+              }
+            ]
+          }
+        },
+        "servidor": {
+          "matriculas": [],
+          "info_extras": {},
+          "ctps": [
+            {
+              "ctps": "8033024",
+              "ctps_serie": "001",
+              "ctps_digital": "false",
+              "ctps_emissao": "2005-02-17",
+              "ctps_uf": "RN",
+              "contratos": []
+            }
+          ],
+          "ctc": []
+        },
+        "biometria": {
+          "facial": [],
+          "digital": []
+        },
+        "avaliacao": {
+          "selecionado": "5"
+        },
+        "validacao": {
+          "protocolo": "99ed335dec98",
+          "emissao": "2025-11-14 19:37:28"
+        },
+        "docs": {
+          "s4ljz9": [],
+          "cnbbg1": [],
+          "me1zbp": [],
+          "kilwf3": [
+            {
+              "file_id": "cfeee63f2dd018d7dd27ed134017f1.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/cfeee63f2dd018d7dd27ed134017f1.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123644
+              }
+            },
+            {
+              "file_id": "bcc46cf309c590763d4c314e713af7.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/bcc46cf309c590763d4c314e713af7.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123596
+              }
+            }
+          ],
+          "cjiy3i": [],
+          "j8rzfu": [
+            {
+              "file_id": "9fd55e7db061854684eff67ecc3a38.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/9fd55e7db061854684eff67ecc3a38.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123863
+              }
+            },
+            {
+              "file_id": "c0123b3e00c767820768c702c3d862.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/c0123b3e00c767820768c702c3d862.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123828
+              }
+            },
+            {
+              "file_id": "59fe96f907f558426be7b718cdfb8e.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/59fe96f907f558426be7b718cdfb8e.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123699
+              }
+            },
+            {
+              "file_id": "bc576b59c64e4e2791d695d2f0c2a5.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/bc576b59c64e4e2791d695d2f0c2a5.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123670
+              }
+            }
+          ],
+          "b1f25k": [],
+          "dhar00": [
+            {
+              "file_id": "2a2773494df78bfd3a5cf28ec7e814.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/2a2773494df78bfd3a5cf28ec7e814.jpg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123425
+              }
+            },
+            {
+              "file_id": "59f2283bf5639693c5a30145b0885e.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/59f2283bf5639693c5a30145b0885e.jpg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123404
+              }
+            }
+          ],
+          "ydog05": [
+            {
+              "file_id": "ecb29343a13bc906c2e5ca9696dfb9.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/ecb29343a13bc906c2e5ca9696dfb9.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123528
+              }
+            },
+            {
+              "file_id": "3f33bd10570e5d9ae56d608dd637ef.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/3f33bd10570e5d9ae56d608dd637ef.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123495
+              }
+            }
+          ],
+          "uw7l3t": [],
+          "rfgp1s": [
+            {
+              "file_id": "9241bc7aec4e8b4fedc46a783b75ec.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/9241bc7aec4e8b4fedc46a783b75ec.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124135
+              }
+            }
+          ],
+          "eoaedt": [],
+          "mw7ejh": [],
+          "hg7h0v": [
+            {
+              "file_id": "9437d63073666a7e4b026cb4d0c3d7.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/9437d63073666a7e4b026cb4d0c3d7.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "5796692485438711385",
+                "timestamp": 1763148369
+              }
+            },
+            {
+              "file_id": "3197bd6c0f73a0acb99f2615b051b4.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/3197bd6c0f73a0acb99f2615b051b4.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123462
+              }
+            }
+          ],
+          "yfq7bg": [],
+          "b2j5qi": [
+            {
+              "file_id": "e98c75c2073b9b04e6a34083dfcb4b.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/e98c75c2073b9b04e6a34083dfcb4b.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124218
+              }
+            }
+          ],
+          "eiq3g9": [],
+          "zmspog": [],
+          "sdh4ld": [
+            {
+              "file_id": "a8f1d089adcc4f2fae18241f1a03de.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/a8f1d089adcc4f2fae18241f1a03de.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124384
+              }
+            },
+            {
+              "file_id": "2eda810688ea186371ec34611bf16a.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/2eda810688ea186371ec34611bf16a.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124361
+              }
+            },
+            {
+              "file_id": "8432912b77e2c2ed37255074a620c1.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/8432912b77e2c2ed37255074a620c1.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124303
+              }
+            }
+          ],
+          "tdlt8z": [],
+          "kneeio": [],
+          "d1pnsj": [],
+          "btvl1j": [
+            {
+              "file_id": "ac95ee1da01ad72b94e91238cd07ae.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/ac95ee1da01ad72b94e91238cd07ae.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124075
+              }
+            },
+            {
+              "file_id": "b6a72f0b9d76c3294603da755ef9ab.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/b6a72f0b9d76c3294603da755ef9ab.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124052
+              }
+            },
+            {
+              "file_id": "87fafa6ba33d3eedf5b873c3001e40.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/87fafa6ba33d3eedf5b873c3001e40.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124030
+              }
+            },
+            {
+              "file_id": "c9097e22e4ad2171dbe4f2f0c59c12.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/c9097e22e4ad2171dbe4f2f0c59c12.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123986
+              }
+            },
+            {
+              "file_id": "257c392f03f8c21d9dc835bd076cd2.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/257c392f03f8c21d9dc835bd076cd2.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123964
+              }
+            },
+            {
+              "file_id": "2a56ebb013c4349d3d0f4a72dfea88.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/2a56ebb013c4349d3d0f4a72dfea88.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763123897
+              }
+            }
+          ],
+          "un8jiv": [],
+          "ebdf70": [],
+          "d06f17": [],
+          "f92d1a": [],
+          "f7e2ae": [],
+          "wxgu4d": [
+            {
+              "file_id": "49ace26ad41419fa38cd1944244826.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/49ace26ad41419fa38cd1944244826.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763124198
+              }
+            }
+          ]
+        },
+        "elapsed_time_ms": 2000
+      }
+    }
+  },
+  {
+    "status": true,
+    "data": {
+      "RecadAPI": {
+        "pessoa": {
+          "perfil": {
+            "nome": "ALAN FABIO TRAJANO BEZERRA",
+            "nome_social": null,
+            "nascimento": "1981-11-28",
+            "obito": null,
+            "sexo": "M",
+            "estado_civil": "sy77y6",
+            "nome_pai": "ANTONIO TRAJANO DA SILVA",
+            "nome_mae": "MARIA DAS NEVES BEZERRA SILVA",
+            "obs1": " ",
+            "obs2": null
+          },
+          "bio": {
+            "pne": null,
+            "etnia": null,
+            "naturalidade": "",
+            "nacionalidade": "Brasileira"
+          },
+          "documentos": {
+            "cpf": {
+              "cpf": "04669005464",
+              "cpf_dv": "00",
+              "protocolo": "197A.6BFF.B34D.FA6C",
+              "data_consulta": "2025-11-27 17:23:56"
+            },
+            "identidade": {
+              "identidade": "2117774",
+              "emissao": "2019-12-04 00:00:00",
+              "emissor": "SDS",
+              "uf": "RN"
+            },
+            "cnh": {},
+            "titulo_eleitor": {
+              "titulo_eleitor": "020651501635",
+              "secao": "0054",
+              "zona": "008",
+              "emissao": "2015-09-01",
+              "localidade": 7276
+            },
+            "ppn": {
+              "ppn": "12900368644",
+              "emissao": "2003-11-26"
+            }
+          },
+          "contatos": {
+            "telefones": [
+              {
+                "tel_id": "6855944500242446553",
+                "tipo": "M",
+                "dddi": 55,
+                "ddd": 84,
+                "prefixo": "99127",
+                "sufixo": "7269",
+                "verif_sms": 0,
+                "verif_manual": 0,
+                "tel_class": "C",
+                "tel_obs": ""
+              }
+            ],
+            "emails": [],
+            "enderecos": [
+              {
+                "cep": "59460000",
+                "tipo_logradouro": "RUA",
+                "logradouro": "JOSE ROMUALDO  ",
+                "numero": "56",
+                "complemento": null,
+                "bairro": null,
+                "cidade": "São Paulo do Potengi"
+              }
+            ]
+          },
+          "familia": {
+            "ytdld6": [
+              {
+                "id": "6858201742218236200",
+                "cpf": "70920561446",
+                "nome": "ALINY CARINE TOMAZ BEZERRA",
+                "nome_social": null,
+                "nascimento": "2011-03-07",
+                "obito": null,
+                "sexo": "f6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7276,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133567716521469",
+                  "pf_id": "6858201742218236200",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2011-03-07",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2011-03-07",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              },
+              {
+                "id": "6858200949809767591",
+                "cpf": "70920587402",
+                "nome": "ANNY CAROLINE TOMAZ BEZERRA",
+                "nome_social": null,
+                "nascimento": "2007-05-06",
+                "obito": null,
+                "sexo": "f6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7221,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133567716521469",
+                  "pf_id": "6858200949809767591",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2007-05-06",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2007-05-06",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              },
+              {
+                "id": "6858199925203847274",
+                "cpf": "70920599419",
+                "nome": "ALANY CAREN TOMAZ BEZERRA",
+                "nome_social": null,
+                "nascimento": "2009-04-16",
+                "obito": null,
+                "sexo": "f6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7276,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094133567716521469",
+                  "pf_id": "6858199925203847274",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2009-04-16",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2009-04-16",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "f4p7xc": [],
+            "w8tnca": [],
+            "tnarzl": [],
+            "orad47": [],
+            "all2rq": [],
+            "bqcsnt": [],
+            "yfu1yn": []
+          }
+        },
+        "avatar": {
+          "wa9tia": {
+            "public": [],
+            "private": [
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/0bcb6b8120c74c05933fe9e4dd140f.jpg"
+              },
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/b9b456b19497afce45cdaf1fd5a38f.jpg"
+              }
+            ]
+          }
+        },
+        "servidor": {
+          "matriculas": [],
+          "info_extras": {},
+          "ctps": [
+            {
+              "ctps": "",
+              "ctps_serie": "",
+              "ctps_digital": "true",
+              "ctps_emissao": null,
+              "ctps_uf": "",
+              "contratos": []
+            }
+          ],
+          "ctc": []
+        },
+        "biometria": {
+          "facial": [],
+          "digital": []
+        },
+        "avaliacao": {
+          "selecionado": "5"
+        },
+        "validacao": {
+          "protocolo": "3b21deaa9cc7",
+          "emissao": "2025-11-27 17:24:03"
+        },
+        "docs": {
+          "s4ljz9": [],
+          "cnbbg1": [],
+          "me1zbp": [],
+          "kilwf3": [],
+          "cjiy3i": [],
+          "j8rzfu": [
+            {
+              "file_id": "c1dda6b619248c82a7222e8fbc68b1.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/c1dda6b619248c82a7222e8fbc68b1.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995578
+              }
+            },
+            {
+              "file_id": "3b655f28c48b0dbccc200f80596a23.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/3b655f28c48b0dbccc200f80596a23.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995551
+              }
+            },
+            {
+              "file_id": "64ab0474eb3388c4a31cb3414c0b9c.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/64ab0474eb3388c4a31cb3414c0b9c.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995527
+              }
+            },
+            {
+              "file_id": "45e161fdde50d014798c0830e30d8b.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/45e161fdde50d014798c0830e30d8b.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995216
+              }
+            }
+          ],
+          "b1f25k": [],
+          "dhar00": [
+            {
+              "file_id": "673fe9170fdb7ab0f2b8cc55ff21f1.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/673fe9170fdb7ab0f2b8cc55ff21f1.jpg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995132
+              }
+            },
+            {
+              "file_id": "1f8e28e5fc2c96eb94c6553b284981.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/1f8e28e5fc2c96eb94c6553b284981.jpg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995102
+              }
+            }
+          ],
+          "ydog05": [
+            {
+              "file_id": "e82c194dbaca6899e4750666433dd2.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/e82c194dbaca6899e4750666433dd2.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995625
+              }
+            }
+          ],
+          "uw7l3t": [],
+          "rfgp1s": [
+            {
+              "file_id": "860e930799591db8cdd0d601884f75.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/860e930799591db8cdd0d601884f75.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995647
+              }
+            }
+          ],
+          "eoaedt": [],
+          "mw7ejh": [],
+          "hg7h0v": [
+            {
+              "file_id": "37ecbee826f84d60b740907eecba5d.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/37ecbee826f84d60b740907eecba5d.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995163
+              }
+            }
+          ],
+          "yfq7bg": [],
+          "b2j5qi": [
+            {
+              "file_id": "a4696807954abbf1cf5b38e42f9d17.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/a4696807954abbf1cf5b38e42f9d17.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995360
+              }
+            }
+          ],
+          "eiq3g9": [],
+          "zmspog": [],
+          "sdh4ld": [],
+          "tdlt8z": [
+            {
+              "file_id": "e939d14677198b8dd8ca91aeedfd2f.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/e939d14677198b8dd8ca91aeedfd2f.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995312
+              }
+            }
+          ],
+          "kneeio": [],
+          "d1pnsj": [],
+          "btvl1j": [],
+          "un8jiv": [],
+          "ebdf70": [],
+          "d06f17": [],
+          "f92d1a": [],
+          "f7e2ae": [],
+          "wxgu4d": [
+            {
+              "file_id": "ba9fa5f0508b561032cb3fed8ee5ae.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/ba9fa5f0508b561032cb3fed8ee5ae.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763995666
+              }
+            }
+          ]
+        },
+        "elapsed_time_ms": 3000
+      }
+    }
+  },
+  {
+    "status": true,
+    "data": {
+      "RecadAPI": {
+        "pessoa": {
+          "perfil": {
+            "nome": "ALBERT CHARLES BARBOSA",
+            "nome_social": null,
+            "nascimento": "1975-08-02",
+            "obito": null,
+            "sexo": "M",
+            "estado_civil": "sy77y6",
+            "nome_pai": "IRAIDES BARBOSA DOS SANTOS",
+            "nome_mae": "MARIA PAULINA DANTAS DOS SANTOS",
+            "obs1": " ",
+            "obs2": null
+          },
+          "bio": {
+            "pne": null,
+            "etnia": null,
+            "naturalidade": "",
+            "nacionalidade": "Brasileira"
+          },
+          "documentos": {
+            "cpf": {
+              "cpf": "83703055472",
+              "cpf_dv": "00",
+              "protocolo": "EB9F.7437.04E2.85E6",
+              "data_consulta": "2025-11-28 18:21:41"
+            },
+            "identidade": {
+              "identidade": "1358403",
+              "emissao": "2023-01-01 00:00:00",
+              "emissor": "SDS",
+              "uf": "RN"
+            },
+            "cnh": {
+              "cnh": "01105477143",
+              "validade": "2034-08-15",
+              "primeira_habilitacao": "1998-01-15",
+              "categoria": "cnh_b",
+              "observacao": null,
+              "emissao": "2024-08-16",
+              "localidade": 7221
+            },
+            "titulo_eleitor": {
+              "titulo_eleitor": "013523001678",
+              "secao": "0032",
+              "zona": "008",
+              "emissao": "2025-11-24",
+              "localidade": 7276
+            },
+            "ppn": {
+              "ppn": "26888431752",
+              "emissao": "2025-11-17"
+            }
+          },
+          "contatos": {
+            "telefones": [
+              {
+                "tel_id": "6850838289127304736",
+                "tipo": "M",
+                "dddi": 55,
+                "ddd": 84,
+                "prefixo": "99428",
+                "sufixo": "3222",
+                "verif_sms": 0,
+                "verif_manual": 0,
+                "tel_class": "C",
+                "tel_obs": ""
+              }
+            ],
+            "emails": [],
+            "enderecos": [
+              {
+                "cep": "59152675",
+                "tipo_logradouro": "RUA",
+                "logradouro": "DAS AMORAS",
+                "numero": "200",
+                "complemento": null,
+                "bairro": "Nova Parnamirim",
+                "cidade": "Parnamirim"
+              }
+            ]
+          },
+          "familia": {
+            "ytdld6": [
+              {
+                "id": "6858954585335157014",
+                "cpf": "17240413470",
+                "nome": "ARTHUR HYGOR ARAUJO BARBOSA",
+                "nome_social": null,
+                "nascimento": "2010-10-08",
+                "obito": null,
+                "sexo": "m6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7221,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094197198160800328",
+                  "pf_id": "6858954585335157014",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2010-10-08",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2010-10-08",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "f4p7xc": [],
+            "w8tnca": [],
+            "tnarzl": [],
+            "orad47": [],
+            "all2rq": [],
+            "bqcsnt": [],
+            "yfu1yn": []
+          }
+        },
+        "avatar": {
+          "wa9tia": {
+            "public": [],
+            "private": [
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/c032196ec7526a6e3787e6667b855c.jpg"
+              },
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/13ecf6eb07993badd64b0f387f3e89.jpg"
+              }
+            ]
+          }
+        },
+        "servidor": {
+          "matriculas": [],
+          "info_extras": {},
+          "ctps": [
+            {
+              "ctps": "",
+              "ctps_serie": "",
+              "ctps_digital": "true",
+              "ctps_emissao": null,
+              "ctps_uf": "",
+              "contratos": []
+            }
+          ],
+          "ctc": []
+        },
+        "biometria": {
+          "facial": [],
+          "digital": []
+        },
+        "avaliacao": {
+          "selecionado": null
+        },
+        "validacao": {
+          "protocolo": "28bad76ac4e4",
+          "emissao": "2025-11-28 18:21:44"
+        },
+        "docs": {
+          "s4ljz9": [],
+          "cnbbg1": [],
+          "me1zbp": [],
+          "kilwf3": [
+            {
+              "file_id": "eb98d99091308cbf1a633a74310c9c.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/eb98d99091308cbf1a633a74310c9c.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764004692
+              }
+            }
+          ],
+          "cjiy3i": [],
+          "j8rzfu": [
+            {
+              "file_id": "0980e5835eba07b0a876bca74d8806.png",
+              "file_url": "https://storage3.onyxerp.com.br/0980e5835eba07b0a876bca74d8806.png",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764071359
+              }
+            },
+            {
+              "file_id": "2ee9b9650e7a2051678b298260c6ec.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/2ee9b9650e7a2051678b298260c6ec.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764071172
+              }
+            },
+            {
+              "file_id": "e12ab1d643a0f518f5eebd1178a375.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/e12ab1d643a0f518f5eebd1178a375.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763393234
+              }
+            },
+            {
+              "file_id": "5b23453e242483ae1d7855e9f93b20.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/5b23453e242483ae1d7855e9f93b20.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763393210
+              }
+            },
+            {
+              "file_id": "8a2a3d5b3ac65fc30e0dfaf34c91b9.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/8a2a3d5b3ac65fc30e0dfaf34c91b9.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1763393184
+              }
+            }
+          ],
+          "b1f25k": [],
+          "dhar00": [],
+          "ydog05": [
+            {
+              "file_id": "106ef5f3a00fec4994fa432a0db507.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/106ef5f3a00fec4994fa432a0db507.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763393706
+              }
+            }
+          ],
+          "uw7l3t": [],
+          "rfgp1s": [
+            {
+              "file_id": "7ff4e277769dafa8c91de0b19445df.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/7ff4e277769dafa8c91de0b19445df.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763387630
+              }
+            }
+          ],
+          "eoaedt": [],
+          "mw7ejh": [],
+          "hg7h0v": [
+            {
+              "file_id": "c3c9091317dc0780e38ac096f96624.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/c3c9091317dc0780e38ac096f96624.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763395767
+              }
+            }
+          ],
+          "yfq7bg": [],
+          "b2j5qi": [
+            {
+              "file_id": "ef03e609dab7fd56d7bd3689a2ab4d.jpg",
+              "file_url": "https://storage3.onyxerp.com.br/ef03e609dab7fd56d7bd3689a2ab4d.jpg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763395557
+              }
+            }
+          ],
+          "eiq3g9": [],
+          "zmspog": [
+            {
+              "file_id": "f33a07e531f052aef15ed8fc6047b2.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/f33a07e531f052aef15ed8fc6047b2.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763386697
+              }
+            }
+          ],
+          "sdh4ld": [],
+          "tdlt8z": [],
+          "kneeio": [],
+          "d1pnsj": [],
+          "btvl1j": [],
+          "un8jiv": [],
+          "ebdf70": [],
+          "d06f17": [],
+          "f92d1a": [],
+          "f7e2ae": [],
+          "wxgu4d": [
+            {
+              "file_id": "49155fead729348eecfdd33fd98be6.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/49155fead729348eecfdd33fd98be6.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6827831404479929911",
+                "timestamp": 1763394790
+              }
+            }
+          ]
+        },
+        "elapsed_time_ms": 1000
+      }
+    }
+  },
+  {
+    "status": true,
+    "data": {
+      "RecadAPI": {
+        "pessoa": {
+          "perfil": {
+            "nome": "ALDEILZA ALVES DA COSTA DE MELO",
+            "nome_social": null,
+            "nascimento": "1975-02-25",
+            "obito": null,
+            "sexo": "F",
+            "estado_civil": "t5f9wm",
+            "nome_pai": "RAMIRO FERREIRA COSTA",
+            "nome_mae": "MARIA ALVES FERREIRA",
+            "obs1": " ",
+            "obs2": null
+          },
+          "bio": {
+            "pne": null,
+            "etnia": null,
+            "naturalidade": "",
+            "nacionalidade": "Brasileira"
+          },
+          "documentos": {
+            "cpf": {
+              "cpf": "01867813424",
+              "cpf_dv": "00",
+              "protocolo": "4A91.01E2.8862.E381",
+              "data_consulta": "2025-12-04 17:41:03"
+            },
+            "identidade": {
+              "identidade": "01867813424",
+              "emissao": "2024-07-10 00:00:00",
+              "emissor": "SDS",
+              "uf": "RN"
+            },
+            "cnh": {},
+            "titulo_eleitor": {
+              "titulo_eleitor": "014950771643",
+              "secao": "0425",
+              "zona": "009",
+              "emissao": "2025-12-02",
+              "localidade": 7043
+            },
+            "ppn": {
+              "ppn": "17043335165",
+              "emissao": "1994-09-19"
+            }
+          },
+          "contatos": {
+            "telefones": [
+              {
+                "tel_id": "6861630576579257616",
+                "tipo": "M",
+                "dddi": 55,
+                "ddd": 84,
+                "prefixo": "99912",
+                "sufixo": "6944",
+                "verif_sms": 0,
+                "verif_manual": 0,
+                "tel_class": "C",
+                "tel_obs": ""
+              }
+            ],
+            "emails": [],
+            "enderecos": [
+              {
+                "cep": "22790710",
+                "tipo_logradouro": "AVENIDA",
+                "logradouro": "ALFREDO BALTHAZAR DA SILVEIRA",
+                "numero": "289",
+                "complemento": "B01 / 1011",
+                "bairro": "Recreio dos Bandeirantes",
+                "cidade": "Rio de Janeiro"
+              }
+            ]
+          },
+          "familia": {
+            "ytdld6": [
+              {
+                "id": "6863286051353834061",
+                "cpf": "11570077401",
+                "nome": "JOAQUIM KALEBE COSTA RODRIGUES DE MELO",
+                "nome_social": null,
+                "nascimento": "2010-05-20",
+                "obito": null,
+                "sexo": "m6rj36",
+                "est_civil": "sy77y6",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": 7221,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094197249386886480",
+                  "pf_id": "6863286051353834061",
+                  "rel": "ytdld6",
+                  "data_inicio_dep": "2010-05-20",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2010-05-20",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "f4p7xc": [],
+            "w8tnca": [
+              {
+                "id": "6863284651108772086",
+                "cpf": "67256287453",
+                "nome": "FRANCISCO DE ASSIS RODRIGUES DE MELO",
+                "nome_social": null,
+                "nascimento": "1970-08-16",
+                "obito": null,
+                "sexo": "m6rj36",
+                "est_civil": "t5f9wm",
+                "escol": "nlari2",
+                "bio": {
+                  "pne": null,
+                  "raca_cor": null,
+                  "nat": null,
+                  "nac": 33
+                },
+                "extras": {
+                  "parent_id": "6094197249386886480",
+                  "pf_id": "6863284651108772086",
+                  "rel": "w8tnca",
+                  "data_inicio_dep": "2010-08-27",
+                  "data_fim_dep": null,
+                  "data_casamento_uniao": null,
+                  "dep_irrf": "N",
+                  "dep_previdenciario": "S",
+                  "observacao": null
+                },
+                "files": {
+                  "wa9tia": {
+                    "public": [],
+                    "private": []
+                  }
+                },
+                "data_inicio_dependencia": "2010-08-27",
+                "data_fim_dependencia": null,
+                "data_casamento_uniao": null,
+                "dep_irrf": "N",
+                "dep_previdenciario": "S",
+                "observacao": null
+              }
+            ],
+            "tnarzl": [],
+            "orad47": [],
+            "all2rq": [],
+            "bqcsnt": [],
+            "yfu1yn": []
+          }
+        },
+        "avatar": {
+          "wa9tia": {
+            "public": [],
+            "private": [
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/ded2297dba73ff4a1f326f1c7a07e5.jpeg"
+              },
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/459d4f0021530e3312d875da963ea3.jpeg"
+              },
+              {
+                "foto_url": "https://storage3.onyxerp.com.br/0f13baf2d5e2bf51ce0450943de104.jpeg"
+              }
+            ]
+          }
+        },
+        "servidor": {
+          "matriculas": [],
+          "info_extras": {},
+          "ctps": [
+            {
+              "ctps": "52164",
+              "ctps_serie": "010",
+              "ctps_digital": "false",
+              "ctps_emissao": "1991-05-14",
+              "ctps_uf": "RN",
+              "contratos": []
+            }
+          ],
+          "ctc": []
+        },
+        "biometria": {
+          "facial": [],
+          "digital": []
+        },
+        "avaliacao": {
+          "selecionado": null
+        },
+        "validacao": {
+          "protocolo": "7121f6cc4434",
+          "emissao": "2025-12-04 17:46:55"
+        },
+        "docs": {
+          "s4ljz9": [],
+          "cnbbg1": [],
+          "me1zbp": [],
+          "kilwf3": [
+            {
+              "file_id": "13ae347eea969814dae370985f28dc.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/13ae347eea969814dae370985f28dc.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672683
+              }
+            },
+            {
+              "file_id": "a47dcbb7b3bb7cb694d3869255ed46.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/a47dcbb7b3bb7cb694d3869255ed46.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672661
+              }
+            }
+          ],
+          "cjiy3i": [],
+          "j8rzfu": [
+            {
+              "file_id": "1ad23b3eb4fbf46525679359623028.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/1ad23b3eb4fbf46525679359623028.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672709
+              }
+            }
+          ],
+          "b1f25k": [],
+          "dhar00": [
+            {
+              "file_id": "f17e5de1ab18c6e3442924100a4a9e.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/f17e5de1ab18c6e3442924100a4a9e.jpeg",
+              "public": true,
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "5796692485438711385",
+                "timestamp": 1764870029
+              }
+            }
+          ],
+          "ydog05": [
+            {
+              "file_id": "c1d4365816ce26467fdd48144cc261.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/c1d4365816ce26467fdd48144cc261.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672584
+              }
+            },
+            {
+              "file_id": "4ba075f8b6428d518e211ccd9784f7.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/4ba075f8b6428d518e211ccd9784f7.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672562
+              }
+            }
+          ],
+          "uw7l3t": [],
+          "rfgp1s": [
+            {
+              "file_id": "e87eddb3ec51d8381e7ee65d62fbdb.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/e87eddb3ec51d8381e7ee65d62fbdb.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672635
+              }
+            }
+          ],
+          "eoaedt": [],
+          "mw7ejh": [],
+          "hg7h0v": [
+            {
+              "file_id": "da6edeb14f6c068f6b1c60ac8c6f1f.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/da6edeb14f6c068f6b1c60ac8c6f1f.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672608
+              }
+            }
+          ],
+          "yfq7bg": [],
+          "b2j5qi": [
+            {
+              "file_id": "bae6bd9ed273ac4db2a070bec4c28c.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/bae6bd9ed273ac4db2a070bec4c28c.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672744
+              }
+            }
+          ],
+          "eiq3g9": [],
+          "zmspog": [
+            {
+              "file_id": "f17e5de1ab18c6e3442924100a4a9e.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/f17e5de1ab18c6e3442924100a4a9e.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672546
+              }
+            }
+          ],
+          "sdh4ld": [
+            {
+              "file_id": "3cfb5a4118b9c2a3fa58beafd03674.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/3cfb5a4118b9c2a3fa58beafd03674.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672818
+              }
+            },
+            {
+              "file_id": "87a03a3424b8041f6338d5197af130.jpeg",
+              "file_url": "https://storage3.onyxerp.com.br/87a03a3424b8041f6338d5197af130.jpeg",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764672802
+              }
+            }
+          ],
+          "tdlt8z": [],
+          "kneeio": [],
+          "d1pnsj": [],
+          "btvl1j": [],
+          "un8jiv": [],
+          "ebdf70": [],
+          "d06f17": [],
+          "f92d1a": [],
+          "f7e2ae": [],
+          "wxgu4d": [
+            {
+              "file_id": "065b267a55f110306d4a626bf5c923.pdf",
+              "file_url": "https://storage3.onyxerp.com.br/065b267a55f110306d4a626bf5c923.pdf",
+              "author": {
+                "oid": "272d57cc676446457468a4cee1bab5",
+                "uupfid": "6800069727604455896",
+                "timestamp": 1764682161
+              }
+            }
+          ]
+        },
+        "elapsed_time_ms": 2000
+      }
+    }
+  }
+]
